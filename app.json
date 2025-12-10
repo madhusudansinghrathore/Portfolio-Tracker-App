@@ -13,7 +13,8 @@
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.madhusudansinghrathore.portfolio-tracker-app-mobile"
     },
     "android": {
       "adaptiveIcon": {
